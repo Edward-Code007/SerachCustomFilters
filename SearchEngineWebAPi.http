@@ -1,0 +1,10 @@
+@SearchEngineWebAPi_HostAddress = http://localhost:5010
+
+@Page = "page=1"
+@PageSize = "pagesize=3"
+@Brand = "brand=MSI"
+
+GET {{SearchEngineWebAPi_HostAddress}}/filter?minprice=2000&maxprice=100
+Accept: application/json
+
+###
